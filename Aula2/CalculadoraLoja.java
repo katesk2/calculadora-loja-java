@@ -1,5 +1,5 @@
 import java.util.Scanner;
-
+// Calculadora da Loja da Dona Gabrielinha
 public class CalculadoraLoja {
 
     public static void main(String[] args) {
